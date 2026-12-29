@@ -1,8 +1,9 @@
 {
 	"@metadata": {
 		"authors": [
-			"Jeeputer"
+			"Jeeputer",
+			"LProfo"
 		]
 	},
-	"bs-filterabletables-ve-filterable-option": "قابل پالایش"
+	"bs-filterabletables-ve-filterable-option": "پالایش‌پذیر"
 }
